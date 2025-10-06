@@ -1,0 +1,72 @@
+@font-face {
+    font-family: e1234;
+    src: url("/E1234.ttf");
+}
+
+@font-face {
+    font-family: Handwritten;
+    src: url("/Handwritten-Halloween.otf");
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #0d1b2a;
+    font-family: Handwritten;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#home {
+    background: #0a0001;
+    font-size: 90px;
+    color: #F94F6D;
+    width: 155px;
+    margin: 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-family: e1234;
+    padding-top: 10px;
+}
+
+#guest {
+    background: #0a0001;
+    font-size: 90px;
+    color: #F94F6D;
+    width: 155px;
+    margin: 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-family: e1234;
+    padding-top: 10px;
+}
+
+button {
+    background: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: solid #e0e1dd;
+    color: #fb8500;
+    font-family: Handwritten;
+}
+
+.btn {
+    width: 155px;
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+h3 {
+    color: #fb8500;
+    font-size: 40px;
+    margin-bottom: 0px;
+    font-family: Handwritten;
+}
+
+.new {
+    font-family: Handwritten;
+}
